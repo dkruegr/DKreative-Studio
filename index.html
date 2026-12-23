@@ -1,437 +1,395 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <link rel="icon" type="image/svg" href="Assets/favicon.svg">
-
-  
-  <!-- Preconnects -->
-  <link rel="preconnect" href="https://embed.typeform.com">
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-
-  <!-- Font performance optimization -->
-  <link rel="preload" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700&display=swap" as="style" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700&display=swap" rel="stylesheet" crossorigin>
-  
-  <!-- Main styles and scripts -->
-  <link rel="stylesheet" href="style.css">
-  <link rel="preload" href="script.js" as="script">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="Assets/favicon.svg">
 
   <title>DKreative Studio – Where Vision Becomes Reality</title>
-  <meta name="title" content="DKreative Studio – Where Vision Becomes Reality">
-  <meta name="description" content="Specializing in E-commerce Websites and Startup Solutions. Our proven ADDIE methodology ensures your project’s success from start to finish.">
-  <meta name="keywords" content="DKreative Studio, design studio, ui ux, web design, branding, product design, creative agency, design agency">
+  <meta name="description" content="We design, build and launch brands, products and online stores for startups and businesses that take their work seriously.">
+  <meta name="keywords" content="DKreative Studio, design studio, ui ux, web design, branding, product design, creative agency, e-commerce">
   <meta name="author" content="DKreative Studio">
   <meta name="robots" content="index, follow">
 
-<!-- Open Graph (Universal for most platforms) -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://www.dkreativestudio.com">
-<meta property="og:title" content="DKreative Studio – Where Vision Becomes Reality">
-<meta property="og:description" content="Specializing in E-commerce Websites and Startup Solutions. Our proven ADDIE methodology ensures your project’s success from start to finish.">
-<meta property="og:image" content="https://www.dkreativestudio.com/Assets/Opengraph-image.png">
-<meta property="og:image:alt" content="DKreative Studio brand preview">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.dkreativestudio.com">
+  <meta property="og:title" content="DKreative Studio – Where Vision Becomes Reality">
+  <meta property="og:description" content="We design, build and launch brands, products and online stores for startups and businesses that take their work seriously.">
+  <meta property="og:image" content="https://www.dkreativestudio.com/Assets/Opengraph-image.png">
 
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://www.dkreativestudio.com">
   <meta name="twitter:title" content="DKreative Studio – Where Vision Becomes Reality">
-  <meta name="twitter:description" content="Specializing in E-commerce Websites and Startup Solutions. Our proven ADDIE methodology ensures your project’s success from start to finish.">
+  <meta name="twitter:description" content="We design, build and launch brands, products and online stores for startups and businesses that take their work seriously.">
   <meta name="twitter:image" content="https://www.dkreativestudio.com/Assets/Opengraph-image.png">
 
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4C2LQTQL0Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-4C2LQTQL0Z');
-</script>
+  <link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+  <link href="https://fonts.bunny.net/css?family=cabinet-grotesk:400,500,700|clash-display:500,600" rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4C2LQTQL0Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4C2LQTQL0Z');
+  </script>
+  <script src="https://embed.typeform.com/next/embed.js"></script>
 </head>
 <body>
 
-  <!-- Header Section -->
-
-  <header>
-    <nav class="navbar">
-      <a href="https://www.dkreativestudio.com" class="nav-logo" aria-label="Homepage">
-        <img src="Assets/Wordmark Logo white.svg" alt="Logo" class="header-logo" />
+  <!-- Header -->
+  <header style="position:sticky;top:0;z-index:20;background:var(--k11);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--k12)">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px">
+      <a href="#top" aria-label="DKreative Studio home" style="display:flex;align-items:center;min-height:44px;flex:0 0 auto">
+        <span class="wm" role="img" aria-label="DKreative Studio" style="width:184px"></span>
       </a>
-      <div class="nav-links">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#portfolio">Works</a>
-      </div>
-
-      <button class="hamburger" aria-label="Menu">
-        <img src="Assets/Hamburger Menu White.svg" alt="hamburger menu icon" class="hamburger-icon"/>
+      <nav class="navlinks" aria-label="Main" style="display:flex;align-items:center;gap:36px;font-size:16px;font-weight:500">
+        <a class="nl" href="#about">About</a>
+        <a class="nl" href="#services">Services</a>
+        <a class="nl" href="#work">Work</a>
+      </nav>
+      <a class="btn btn--sm nav-cta" data-tf-popup="FbzTUHmy" data-tf-opacity="100" data-tf-size="90" style="cursor:pointer">Start a project</a>
+      <button class="mobile-nav-btn" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
       </button>
-      <!-- Mobile menu (like accordion answer container) -->
-     <div class="nav-dropdown">
-      <div class="nav-dropdown-links">
-        <a href="#services">Services</a>
-        <a href="#about">About</a>
-        <a href="#portfolio">Works</a>
-        <button class="header-button" onclick="window.open('https://calendly.com/adejolajames14backup/discovery', '_blank')">Book a Call</button>
-      </div>
-     </div>
-      <button class="header-button" onclick="window.open('https://calendly.com/adejolajames14backup/discovery', '_blank')">Book a Call</button>
-    </nav>
+    </div>
   </header>
 
-
-  <!-- Hero Section -->
-
-  <section id="hero" class="hero">
-    <div class="hero-text-container">
-      <div class="hero-display-container">
-        <h1 class="hero-display">Dkreative Studio</h1>
-        <h2 class="hero-subdisplay">Where Vision Becomes Reality</h2>
-      </div>
-      <h3 class="hero-description">Specializing in E-commerce Websites and Startup Solutions</h3>
-    </div>
-    <!-- <div class="hero-carousel">
-      <div class="carousel-track">
-        <div class="carousel-item"><img src="Assets/Daycare Thumbnail.png" alt="Daycare website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Ravwork Cover Art.png" alt="Fasthetics website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Timecapsule Cover.png" alt="Timecapsule website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/DeepClean Thumbnail.png" alt="Deepclean website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Precious Portfolio Cover.png" alt="Precious' portfolio website thumbnail" fetchpriority="high" decoding="async"/></div>
-        
-        Duplicate for smooth infinite scroll
-        <div class="carousel-item"><img src="Assets/Daycare Thumbnail.png" alt="Daycare website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Ravwork Cover Art.png" alt="Fasthetics website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Timecapsule Cover.png" alt="Timecapsule website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/DeepClean Thumbnail.png" alt="Deepclean website thumbnail" fetchpriority="high" decoding="async"/></div>
-        <div class="carousel-item"><img src="Assets/Precious Portfolio Cover.png" alt="Precious' portfolio website thumbnail" fetchpriority="high" decoding="async"/></div>
-      </div>
-    </div> -->
-
-  </section>
-
-
-  <!-- Services Section -->
-
-  <section id="services" class="services">
-    <div class="services-text-container">
-      <div class="services-heading animate-header"><img src="Assets/Section Ellipse.svg" class="section-ellipse" alt="ellipse icon"><h2>Our Services</h2></div>
-      <p>We offer a comprehensive suite of digital services to help your business thrive in the digital age.</p>
-    </div>
-    <div class="services-container">
-      <div class="service animate-card">
-        <img src="Assets/product design.svg" class="service-icon" alt="product design icon">
-        <h2 class="service-title">Product Design</h2>
-        <p class="service-description">Intuitive, user-focused digital products with seamless functionality and visual clarity.</p>
-      </div>
-      <div class="service animate-card">
-        <img src="Assets/branding.svg" class="service-icon" alt="layers icon">
-        <h2 class="service-title">Branding</h2>
-        <p class="service-description">Strong, consistent brand identities that communicate your story and values clearly.</p>
-      </div>
-      <div class="service animate-card">
-        <img src="Assets/framer filled.svg" class="service-icon" alt="framer icon">
-        <h2 class="service-title">Framer Development</h2>
-        <p class="service-description">Designing and developing interactive, visually engaging websites using Framer.</p>
-      </div>
-      <div class="service animate-card">
-        <img src="Assets/development.svg" class="service-icon" alt="development icon">
-        <h2 class="service-title">Web Development</h2>
-        <p class="service-description">Responsive, high-performance websites with clean code and modern best practices.</p>
-      </div>
-      <div class="service animate-card">
-        <img src="Assets/webflow.svg" class="service-icon" alt="webflow icon">
-        <h2 class="service-title">Webflow Development</h2>
-        <p class="service-description">Building pixel-perfect, responsive websites with full customization in Webflow.</p>
-      </div>
-      <div class="service animate-card">
-        <img src="Assets/ecommerce.svg" class="service-icon" alt="ecommerce icon">
-        <h2 class="service-title">E-commerce</h2>
-        <p class="service-description">Optimized online stores designed to increase engagement and drive sales.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- About Us Section -->
-
-  <section id="about" class="about-us"> 
-    <div class="left-container">
-      <div class="about-us-heading animate-header"><img src="Assets/Section Ellipse.svg" class="section-ellipse" alt="elilipse icon"> <h2>The DK Process</h2></div>
-      <div class="about-text-container">
-        <h1 class="about-display animate-display">Define. Kreate. Ship</h1>
-        <p>Our proven ADDIE methodology ensures your project’s success from start to finish.</p>
-      </div>
-      <button class="about-button">Start Your Journey</button>
-    </div>
-    <div class="right-container">
-      <div class="step animate-step">
-        <img src="Assets/Process Indicator.svg" class="step-indicator" alt="Step indicator icon">
-        <div class="step-message-container">
-          <div class="step-heading-container">
-            <p class="step-number">01</p>
-            <h2 class="step-heading">Analyze</h2>
-          </div>
-          <p class="step-message">We begin with a thorough analysis of your needs, goals, and target audience to create the perfect strategy.</p>
-        </div>
-      </div>
-      <div class="step animate-step">
-        <img src="Assets/Process Indicator.svg" class="step-indicator" alt="Step indicator icon">
-        <div class="step-message-container">
-          <div class="step-heading-container">
-            <p class="step-number">02</p>
-            <h2 class="step-heading">Design</h2>
-          </div>
-          <p class="step-message">Our team crafts detailed wireframes and visual concepts, ensuring every element serves a purpose.</p>
-        </div>
-      </div>
-      <div class="step animate-step">
-        <img src="Assets/Process Indicator.svg" class="step-indicator" alt="Step indicator icon">
-        <div class="step-message-container">
-          <div class="step-heading-container">
-            <p class="step-number">03</p>
-            <h2 class="step-heading">Develop</h2>
-          </div>
-          <p class="step-message">We bring your vision to life with clean code and cutting-edge technology, built for performance.</p>
-        </div>
-      </div>
-      <div class="step animate-step">
-        <img src="Assets/Process Indicator.svg" class="step-indicator" alt="Step indicator icon">
-        <div class="step-message-container">
-          <div class="step-heading-container">
-            <p class="step-number">04</p>
-            <h2 class="step-heading">Implement</h2>
-          </div>
-          <p class="step-message">Your project goes live with our careful deployment process and thorough testing procedures.</p>
-        </div>
-      </div>
-      <div class="step animate-step">
-        <img src="Assets/Process Indicator.svg" class="step-indicator" alt="Step indicator icon">
-        <div class="step-message-container">
-          <div class="step-heading-container">
-            <p class="step-number">05</p>
-            <h2 class="step-heading">Evaluate</h2>
-          </div>
-          <p class="step-message">We measure success through data-driven insights and make continuous improvements for optimal results.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Technologies We Use Section -->
-
-  <!-- <section id="technologies" class="tech-we-use">
-    <div class="tech-text-container">
-      <h2 class="tech-we-use-heading animate-header"><img src="Assets/Section Ellipse.svg" class="section-ellipse" alt="elilipse icon">Technologies We Use</h2>
-      <p>At DKreative Studio, we harness the power of cutting-edge technologies to bring your digital vision to life</p>
-    </div>
-    <div class="tech-container animate-container">
-      <div class="tech">Figma</div>
-      <div class="tech">HTML5</div>
-      <div class="tech">CSS3</div>
-      <div class="tech">Javascript</div>
-      <div class="tech">Webflow</div>
-      <div class="tech">Framer</div>
-      <div class="tech">Illustrator</div>
-      <div class="tech">VS Code</div>
-      <div class="tech">Photoshop</div>
-      <div class="tech">Github</div>
-      <div class="tech">Miro</div>
-      <div class="tech">Firebase</div>
-      <div class="tech">Frontend</div>
-      <div class="tech">React</div>
-      <div class="tech">Tailwind</div>
-      <div class="tech">Typescript</div>
-      <div class="tech">React router JS</div>
-      <div class="tech">Node JS</div>
-      <div class="tech">React hooks</div>
-      <div class="tech">Wordpress</div>
-    </div>
-  </section> -->
-
-
-  <!-- Portfolio Section -->
-
-  <section id="portfolio" class="portfolio">
-    <div class="portfolio-text-container">
-      <h2 class="portfolio-heading animate-header"><img src="Assets/Section Ellipse.svg" class="section-ellipse" alt="ellipse icon">Our Portfolio</h2>
-      <p class="portfolio-description animate-display">Featured Works</p>
-    </div>
-    <!-- <div class="portfolio-grid-container">
-      <a href="https://www.figma.com/proto/aUleWJFzbFOn2s6zvQdnlz/Ravwork-Design-Challenge?page-id=0%3A1&node-id=2-5784&viewport=526%2C187%2C0.09&t=gLz4fUpYrXtdi5hP-1&scaling=scale-down-width&content-scaling=fixed" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/Ravwork Portfolio Thumbnail.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Fasthetics</h2>
-            <p class="portfolio-item-description">Athletic clothing online store</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | E-commerce</p>
-          </div>
-        </div>
-      </a> -->
-      <!-- <a href="https://www.figma.com/design/rwlegySI9IP7ydY6ycfzat/Galaxy-Square-NG-Ecommerce-Website-Design?node-id=0-1&t=eG46JWgDZqZEqYUv-1" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/GalaxySquare Portfolio Thumbnail.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Galaxy Square NG & Autos Limited</h2>
-            <p class="portfolio-item-description">Premium tech and lifestyle solution hub marketplace</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | E-commerce</p>
-          </div>
-        </div>
-      </a> -->
-      <!-- <a href="https://www.figma.com/design/jerq8CfNhwAIXBDt4hDPDS/Deep-Cleaning-Services-Website?node-id=269-3373&t=O2xpA8egvL4o28XG-1" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/DeepClean Portfolio Thumbnail.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">DeepClean</h2>
-            <p class="portfolio-item-description">Eco-Friendly deep cleaning business</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | E-commerce</p>
-          </div>
-        </div>
-      </a> -->
-      <a href="https://www.trim-hq.com/" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/Trim Cover Art.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Trim</h2>
-            <p class="portfolio-item-description">Creator Marketing Platform</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">Product Design | UX Design | Branding | E-Commerce</p>
-          </div>
-        </div>
-      </a>
-      <a href="https://tommy-portfolio-website.webflow.io" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/NAME.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Portfolio Website</h2>
-            <p class="portfolio-item-description">Graphics designer portfolio website</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | Webflow</p>
-          </div>
-        </div>
-      </a>
-      <!-- <a href="https://time-capsule-website.web.app" target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/Timecapsule Portfolio Thumbnail.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Time Capsule Website</h2>
-            <p class="portfolio-item-description">Digital time capsule</p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | Web Design | Web Development</p>
-          </div>
-        </div>
-      </a> -->
-      <!-- <a href="https://www.figma.com/design/6RYWxZZOlqyyNFz7oAaUfJ/Daycare-Centre-Landing-Page?node-id=0-1&t=kLe0g4It9TXXf6ko-1 " target="_blank" rel="noopener" class="portfolio-item animate-portfolio-item">
-        <div class="portfolio-item-image-wrapper"><img src="Assets/Daycare Portfolio Thumbnail.png" alt="project thumbnail" class="portfolio-item-thumbnail" loading="lazy"></div>
-        <div class="portfolio-item-details">
-          <div class="portfolio-item-text-container">
-            <h2 class="portfolio-item-title">Sunshine Kids</h2>
-            <p class="portfolio-item-description">Children's Daycare </p>
-          </div>
-          <div class="portfolio-item-category-container">
-            <p class="portfolio-item-category">UI/UX Design | Web Design</p>
-          </div>
-        </div>
-      </a> -->
-    </div>
-  </section>
-
-
-  <!-- FAQ Section -->
-
-  <section id="faq" class="faq">
-    <div class="faq-text-container">
-      <h2 class="faq-heading animate-header"><img src="Assets/Section Ellipse.svg" class="section-ellipse" alt="ellipse icon">Frequently Asked Questions</h2>
-      <p>Have questions that need answers? Here are a couple common ones we get asked by viewers</p>
-    </div>
-    <div class="accordion-container animate-container">
-      <div class="accordion-item">
-        <div class="accordion-item-question">What makes DKreative Studio different from other agencies?<img src="Assets/Chevron down.svg" class="chevron-down" alt="chevron down icon"></div>
-        <div class="accordion-item-answer-container">
-          <div class="accordion-item-answer">We follow the ADDIE Model to deliver successful projects. We start by analysing your needs, then design a blueprint with wireframes and brand elements. Next, we develop the project, implement it, and finally evaluate to ensure long-term results.</div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <div class="accordion-item-question">Will we be able to communicate directly with designers?<img src="Assets/Chevron down.svg" class="chevron-down" alt="chevron down icon"></div>
-        <div class="accordion-item-answer-container">
-          <div class="accordion-item-answer">Yes, you’ll have a clear line of communication with our designers, with our team facilitating every step to deliver the best results.</div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <div class="accordion-item-question">How fast are projects completed?<img src="Assets/Chevron down.svg" class="chevron-down" alt="chevron down icon"></div>
-        <div class="accordion-item-answer-container">
-          <div class="accordion-item-answer">Project timelines can be influenced by factors such as project scope, complexity, design requirements, technical considerations, and client collaboration. Throughout the process, we maintain clear communication and careful management, striving to deliver each project on the mutually agreed timelines.</div>
-        </div>
-      </div>
-      <div class="accordion-item">
-        <div class="accordion-item-question">What E-commerce platforms do you support?<img src="Assets/Chevron down.svg" class="chevron-down" alt="chevron down icon"></div>
-        <div class="accordion-item-answer-container">
-          <div class="accordion-item-answer">We work particularly with WordPress and Shopify, but we also support other platforms such as Webflow and Framer. If you’re using a different platform, just let us know your requirements and we’ll find the best way to help.</div>
-        </div>
-      </div>
-      <!-- <div class="accordion-item">
-        <div class="accordion-item-question">What makes DKreative Studio different from other agencies?<img src="Assets/Chevron down.svg" class="chevron-down" alt="chevron down icon"></div>
-        <div class="accordion-item-answer-container">
-          <div class="accordion-item-answer">We use the ADDIE Instructional Model. First we Analyse, breaking down the project into it’s core components. Next, we design. This phase focuses on creating a blueprint for the project’s success. Includes wireframing and mock-ups or prototypes, brand identity. In the 3rd phase, we Develop. This is the hands-on phase where the designs are brought to life and involves coding and iteration. In the 4th and Penultimate phase, we Implement. This involves launching the project and monitoring its performance. In the 5th and final phase, we Evaluate after implementation to ensure long-term success.</div>
-        </div>
-      </div> -->
-    </div>
-  </section>
-
-
-  <!-- Ready To Start Section -->
-
-  <div class="ready-start">
-    <div class="ready-text-container animate-display">
-      <h1>Ready To Start Your Project?</h1>
-      <p>Let's transform your vision into a reality. Our team is ready to bring your ideas to life.</p>
-    </div>
-    <button class="ready-button" onclick="window.open('https://calendly.com/adejolajames14backup/discovery', '_blank')">Book a Call<img src="Assets/Arrow right.svg" alt="arrow right icon"></button>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-menu-link">About</a>
+    <a href="#services" class="mobile-menu-link">Services</a>
+    <a href="#work" class="mobile-menu-link">Work</a>
+    <a href="#process" class="mobile-menu-link">Process</a>
+    <a class="btn" data-tf-popup="FbzTUHmy" data-tf-opacity="100" data-tf-size="90" style="cursor:pointer">Start a project</a>
+    <button class="mobile-nav-btn" aria-label="Close menu" style="position:absolute;top:16px;right:16px">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+    </button>
   </div>
 
-
-  <!-- Footer Section -->
-
-  <footer id="footer" class="footer">
-    <div class="footer-top">
-      <a href="https://www.dkreativestudio.com" class="footerlogo" aria-label="Homepage">
-        <img src="Assets/Footer Icon & Wordmark.svg" alt="Logo" class="footer-logo">
+  <!-- Hero -->
+  <section id="top" class="wrap" style="padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(72px,8vw,120px);display:flex;flex-direction:column;align-items:center;text-align:center">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 600 600" fill="none" style="display:block;width:100%;height:auto;overflow:visible">
+        <defs>
+          <clipPath id="eyeclip" clipPathUnits="userSpaceOnUse">
+            <path class="lidU" d="M110 300 C190 170 410 170 490 300 Z"></path>
+            <path class="lidL" d="M110 300 C190 410 410 410 490 300 Z"></path>
+          </clipPath>
+        </defs>
+        <g style="stroke:var(--k13)" stroke-width="1">
+          <line x1="-160" y1="300" x2="660" y2="300"></line>
+          <line x1="300" y1="40" x2="300" y2="560"></line>
+          <line class="draw" x1="110" y1="140" x2="110" y2="460" pathLength="1"></line>
+          <line class="draw" x1="490" y1="140" x2="490" y2="460" pathLength="1"></line>
+          <circle class="draw" cx="300" cy="300" r="190" pathLength="1" stroke-dasharray="3 7"></circle>
+          <path style="stroke:var(--k14)" class="draw" d="M130 140 L470 460 M470 140 L130 460" pathLength="1"></path>
+        </g>
+        <g style="stroke:var(--k15)" stroke-width="1">
+          <path d="M110 492 H490 M110 484 V500 M490 484 V500"></path>
+        </g>
+        <g clip-path="url(#eyeclip)">
+          <g class="iris-in">
+            <g class="look">
+              <circle style="fill:var(--k1);stroke:var(--k16)" cx="300" cy="295" r="82" stroke-width="1.6"></circle>
+              <path id="hatch-path" style="stroke:var(--k17)" stroke-width="0.9"></path>
+              <circle style="stroke:var(--k13)" cx="300" cy="295" r="66" stroke-width="0.8"></circle>
+              <circle style="fill:var(--k18)" cx="300" cy="295" r="34"></circle>
+              <circle cx="316" cy="279" r="8" fill="#fff"></circle>
+              <circle cx="288" cy="308" r="3" fill="#fff" opacity="0.8"></circle>
+            </g>
+          </g>
+        </g>
+        <g style="stroke:var(--k16)" class="lidU" stroke-width="2.2" stroke-linecap="round">
+          <path d="M110 300 C190 170 410 170 490 300"></path>
+          <path d="M165.2 242.4L148.1 225.9M220.6 215.1L208.2 190.5M282.0 203.1L279.3 177.2M344.7 206.4L351.6 180.8M404.1 225.0L416.9 206.8M448.9 253.0L468.1 237.6" stroke-width="1.6"></path>
+          <path style="stroke:var(--k17)" d="M140 262 C215 160 385 160 460 262" stroke-width="1"></path>
+        </g>
+        <g style="stroke:var(--k16)" class="lidL" stroke-width="1.8" stroke-linecap="round">
+          <path d="M110 300 C190 410 410 410 490 300"></path>
+        </g>
+        <path style="stroke:var(--k16)" class="rays" d="M524.1 346.8L553.1 352.9M464.0 428.0L485.3 444.5M360.0 474.8L367.8 497.4M240.0 474.8L232.2 497.4M136.0 428.0L114.7 444.5M75.9 346.8L46.9 352.9M75.9 253.2L46.9 247.1M136.0 172.0L114.7 155.5M240.0 125.2L232.2 102.6M360.0 125.2L367.8 102.6M464.0 172.0L485.3 155.5M524.1 253.2L553.1 247.1" stroke-width="1.6" stroke-linecap="round"></path>
+        <path style="fill:var(--k19)" class="spark s1" d="M470 120 L475 135 L490 140 L475 145 L470 160 L465 145 L450 140 L465 135 Z"></path>
+        <path style="fill:var(--k16)" class="spark s2" d="M140 160 L143 169 L152 172 L143 175 L140 184 L137 175 L128 172 L137 169 Z"></path>
+        <path style="fill:var(--k19)" class="spark s3" d="M520 400 L523 409 L532 412 L523 415 L520 424 L517 415 L508 412 L517 409 Z"></path>
+      </svg>
+    </div>
+    <div class="rv" style="margin-top:clamp(20px,2.4vw,32px);height:0"></div>
+    <p class="rv eyebrow" style="margin:20px 0 0"><span class="eyebrow-dot"></span>Design &amp; development studio</p>
+    <h1 class="rv" style="margin:24px 0 0;max-width:15ch;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(48px,6.6vw,104px);line-height:0.98;letter-spacing:-0.025em;color:var(--k5)">Where vision becomes <span style="color:var(--k20)">reality.</span></h1>
+    <p class="rv" style="margin:28px 0 0;max-width:560px;font-size:20px;line-height:1.5;color:var(--k21)">We design, build and launch brands, products and online stores for startups and businesses that take their work seriously.</p>
+    <div class="rv" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:40px">
+      <a class="btn" data-tf-popup="FbzTUHmy" data-tf-opacity="100" data-tf-size="90" style="cursor:pointer">Start a project
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
       </a>
+      <a class="btn btn--ghost" href="#work">See our work</a>
+    </div>
+  </section>
 
-      <!-- <div class="footer-links"> 
-        <a href="https://dkreativestudio.com" target="_blank" rel="noopener">Services</a>
-        <a href="https://dkreativestudio.com" target="_blank" rel="noopener">About</a>
-        <a href="https://dkreativestudio.com" target="_blank" rel="noopener">Works</a>
-      </div> -->
+  <!-- Vision & Mission -->
+  <section id="about" class="wrap" style="padding-bottom:clamp(96px,10vw,160px)">
+    <div class="rv" style="display:flex;flex-wrap:wrap;gap:24px 48px;padding-top:28px;border-top:1px solid var(--k22)">
+      <div style="flex:1 1 220px">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Vision</p>
+      </div>
+      <p class="word-reveal" data-words data-accents="bold,ideas,impactful,realities" style="flex:3 1 640px;margin:0;font-family:'Clash Display',sans-serif;font-weight:500;font-size:clamp(28px,3.4vw,48px);line-height:1.18;letter-spacing:-0.012em;color:var(--k5)">To empower ambitious founders and businesses to transform bold ideas into impactful realities through design, innovation, and digital experiences.</p>
+    </div>
+    <div class="rv" style="display:flex;flex-wrap:wrap;gap:24px 48px;padding-top:28px;margin-top:clamp(72px,8vw,120px);border-top:1px solid var(--k22)">
+      <div style="flex:1 1 220px">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Mission</p>
+      </div>
+      <p class="word-reveal" data-words data-accents="vision,into,reality" style="flex:3 1 640px;margin:0;font-family:'Clash Display',sans-serif;font-weight:500;font-size:clamp(28px,3.4vw,48px);line-height:1.18;letter-spacing:-0.012em;color:var(--k5)">We help startups and businesses turn their vision into reality through strategic branding, ecommerce experiences, and digital solutions that drive growth, trust, and lasting value.</p>
+    </div>
+  </section>
 
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/james-a-5731551b8 " target="_blank" rel="noopener"><img src="Assets/uil_linkedin-alt.svg" alt="linkedin icon" class="linkedin-icon"/></a> 
-        <a href="https://instagram.com/dkreativestudio" target="_blank" rel="noopener"><img src="Assets/fe_instagram.svg" alt="instagram icon" class="instagram-icon"/></a>
-        <a href="https://x.com/dkreativestudio" target="_blank" rel="noopener"><img src="Assets/devicon_twitter.svg" alt="twitter icon" class="twitter-icon"/></a>
+  <!-- Services -->
+  <section id="services" style="border-top:1px solid var(--band-edge);border-bottom:1px solid var(--band-edge);background:var(--k23);padding:clamp(96px,10vw,160px) 0">
+    <div class="wrap">
+      <div class="rv" style="display:flex;flex-direction:column;align-items:center;text-align:center">
+        <p class="eyebrow" style="color:#fff"><span class="eyebrow-dot"></span>Services</p>
+        <h2 style="margin:20px 0 0;font-family:'Clash Display',sans-serif;font-weight:500;font-size:clamp(36px,4.4vw,64px);line-height:1.04;letter-spacing:-0.02em;color:#fff">What we <span style="color:#99ccf6">do</span></h2>
+        <p style="margin:18px auto 0;max-width:560px;font-size:18px;line-height:1.55;color:var(--k24)">Four disciplines under one roof, so your brand, product and store are built by the same team.</p>
+      </div>
+      <div class="svc-grid">
+        <!-- Product Design -->
+        <article class="svc rv">
+          <div class="viz" style="background:#f4f6f9;position:relative;overflow:hidden">
+            <img src="Assets/pd-bg.svg" alt="" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
+            <img src="Assets/pd-phone-right.png" alt="Pickup app details" style="position:absolute;left:57.5%;top:20.7%;width:30.5%;height:88.3%;border-radius:4%;object-fit:cover;pointer-events:none">
+            <img src="Assets/pd-overlay.svg" alt="" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none">
+            <img src="Assets/pd-phone-left.png" alt="Pickup app home" style="position:absolute;left:19%;top:11.3%;width:34.5%;height:99.7%;border-radius:4.5%;object-fit:cover;pointer-events:none">
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:20px 12px 0">
+            <h3 style="margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.25;color:#0A0B0D">Product Design</h3>
+            <span style="font-size:14px;font-weight:500;color:#5E6573">01</span>
+          </div>
+          <p style="margin:8px 12px 0;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#3C424D">Digital products people understand at first glance.</p>
+          <p style="margin:auto 12px 0;padding-top:14px;font-size:14px;line-height:1.6;font-weight:500;color:#5E6573">UX research · User flows · UI design · Prototyping · Design systems</p>
+        </article>
+
+        <!-- Brand Identity -->
+        <article class="svc rv" style="transition-delay:90ms">
+          <div class="viz">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Brand identity" style="display:block;width:100%;height:100%">
+              <rect width="400" height="300" fill="#FDE68A"></rect>
+              <circle cx="360" cy="40" r="120" fill="#FCD34D" opacity=".55"></circle>
+              <rect x="150" y="36" width="220" height="128" rx="12" fill="#022456"></rect>
+              <text x="170" y="148" fill="#cce5fa" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:6.5px;letter-spacing:.14em">WHERE VISION BECOMES REALITY</text>
+              <rect x="34" y="104" width="220" height="128" rx="12" fill="#fff" stroke="#DDE2E8"></rect>
+              <text x="52" y="214" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:7.5px">Lagos, Nigeria</text>
+              <text x="236" y="214" text-anchor="end" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:7.5px">dkreativestudio.com</text>
+              <rect x="288" y="186" width="80" height="80" rx="20" fill="#022456"></rect>
+              <circle cx="48" cy="262" r="11" fill="#007fe8"></circle>
+              <circle cx="76" cy="262" r="11" fill="#022456"></circle>
+              <circle cx="104" cy="262" r="11" fill="#99ccf6"></circle>
+              <circle cx="132" cy="262" r="11" fill="#e6f2fd" stroke="#ccd3dd"></circle>
+              <text x="160" y="270" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:24px;letter-spacing:-.5px">Aa</text>
+              <text x="196" y="260" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:500;font-size:8.5px">Clash Display</text>
+              <text x="196" y="272" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8px">Cabinet Grotesk</text>
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:20px 12px 0">
+            <h3 style="margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.25;color:#0A0B0D">Brand Identity</h3>
+            <span style="font-size:14px;font-weight:500;color:#5E6573">02</span>
+          </div>
+          <p style="margin:8px 12px 0;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#3C424D">Identities with a clear point of view that stay consistent everywhere.</p>
+          <p style="margin:auto 12px 0;padding-top:14px;font-size:14px;line-height:1.6;font-weight:500;color:#5E6573">Logo &amp; identity · Visual systems · Guidelines · Launch assets</p>
+        </article>
+
+        <!-- Web Development -->
+        <article class="svc rv" style="transition-delay:180ms">
+          <div class="viz">
+            <svg viewBox="0 0 400 300" role="img" aria-label="Web development" style="display:block;width:100%;height:100%">
+              <rect width="400" height="300" fill="#FED7AA"></rect>
+              <circle cx="370" cy="270" r="130" fill="#FDBA74" opacity=".55"></circle>
+              <rect x="24" y="26" width="352" height="252" rx="14" fill="#fff" stroke="#DDE2E8"></rect>
+              <line x1="24" y1="56" x2="376" y2="56" stroke="#EDEFF3"></line>
+              <circle cx="42" cy="41" r="4" fill="#DDE2E8"></circle>
+              <circle cx="55" cy="41" r="4" fill="#DDE2E8"></circle>
+              <circle cx="68" cy="41" r="4" fill="#DDE2E8"></circle>
+              <rect x="136" y="33" width="128" height="16" rx="8" fill="#F4F6F9"></rect>
+              <text x="200" y="44.5" text-anchor="middle" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8.5px">yourbrand.com</text>
+              <text x="42" y="80" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:11px">Northwind</text>
+              <text x="42" y="122" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.4px">Launch faster.</text>
+              <text x="42" y="146" fill="#C2410C" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:21px;letter-spacing:-.4px">Grow further.</text>
+              <text x="42" y="166" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8.5px">Websites built for speed, live in weeks.</text>
+              <rect x="42" y="178" width="76" height="22" rx="11" fill="#C2410C"></rect>
+              <text x="80" y="192" text-anchor="middle" fill="#fff" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:8px">Get started</text>
+              <rect x="42" y="220" width="122" height="40" rx="10" fill="#fff" stroke="#DDE2E8"></rect>
+              <circle class="v-pulse" cx="58" cy="240" r="4.5" fill="#C2410C"></circle>
+              <text x="70" y="237" fill="#0A0B0D" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:9.5px">Deployed</text>
+              <text x="70" y="250" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8px">2 seconds ago</text>
+              <rect x="250" y="216" width="112" height="48" rx="10" fill="#fff" stroke="#DDE2E8"></rect>
+              <circle cx="274" cy="240" r="13" fill="none" stroke="#EDEFF3" stroke-width="4"></circle>
+              <circle cx="274" cy="240" r="13" fill="none" stroke="#C2410C" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="98 100" transform="rotate(-90 274 240)"></circle>
+              <text x="274" y="243.5" text-anchor="middle" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:9px">98</text>
+              <text x="294" y="237" fill="#0A0B0D" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:9px">Performance</text>
+              <text x="294" y="249" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:7.5px">Lighthouse score</text>
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:20px 12px 0">
+            <h3 style="margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.25;color:#0A0B0D">Web Development</h3>
+            <span style="font-size:14px;font-weight:500;color:#5E6573">03</span>
+          </div>
+          <p style="margin:8px 12px 0;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#3C424D">Fast, responsive websites, built in the tool that fits the job.</p>
+          <p style="margin:auto 12px 0;padding-top:14px;font-size:14px;line-height:1.6;font-weight:500;color:#5E6573">Framer · Webflow · WordPress · Custom code</p>
+        </article>
+
+        <!-- E-commerce -->
+        <article class="svc rv" style="transition-delay:270ms">
+          <div class="viz">
+            <svg viewBox="0 0 400 300" role="img" aria-label="E-commerce" style="display:block;width:100%;height:100%">
+              <rect width="400" height="300" fill="#DDD6FE"></rect>
+              <circle cx="30" cy="30" r="130" fill="#C4B5FD" opacity=".55"></circle>
+              <rect x="36" y="24" width="170" height="252" rx="16" fill="#fff" stroke="#DDE2E8"></rect>
+              <rect x="46" y="34" width="150" height="118" rx="10" fill="#C4B5FD"></rect>
+              <rect x="56" y="44" width="36" height="15" rx="7.5" fill="#fff"></rect>
+              <text x="74" y="54.5" text-anchor="middle" fill="#6D28D9" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:7.5px">New</text>
+              <text x="48" y="172" fill="#0A0B0D" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:11px">Kraft Gift Box Set</text>
+              <text x="48" y="186" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8.5px">2 pieces · Recycled card</text>
+              <text x="48" y="211" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:16px">₦45,000</text>
+              <circle cx="160" cy="206" r="5.5" fill="#C9A77C"></circle>
+              <circle cx="174" cy="206" r="5.5" fill="#6D28D9"></circle>
+              <circle cx="188" cy="206" r="5.5" fill="#EDEFF3" stroke="#ccd3dd"></circle>
+              <rect x="46" y="226" width="150" height="36" rx="18" fill="#6D28D9"></rect>
+              <text x="121" y="248" text-anchor="middle" fill="#fff" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:10.5px">Add to cart</text>
+              <g class="v-toast">
+                <rect x="192" y="44" width="182" height="58" rx="14" fill="#fff" stroke="#DDE2E8"></rect>
+                <circle cx="216" cy="73" r="13" fill="#6D28D9"></circle>
+                <path d="M210 73 l4 4 l8 -8" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                <text x="238" y="69" fill="#0A0B0D" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:10.5px">New order #1043</text>
+                <text x="238" y="84" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:500;font-size:8.5px">₦45,000 · Lagos</text>
+              </g>
+              <rect x="226" y="124" width="148" height="146" rx="14" fill="#fff" stroke="#DDE2E8"></rect>
+              <text x="240" y="146" fill="#5E6573" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:8px;letter-spacing:.1em">SALES TODAY</text>
+              <text x="240" y="170" fill="#0A0B0D" style="font-family:'Clash Display',sans-serif;font-weight:600;font-size:17px">₦312,500</text>
+              <rect x="326" y="157" width="36" height="16" rx="8" fill="#EDE9FE"></rect>
+              <text x="344" y="168" text-anchor="middle" fill="#6D28D9" style="font-family:'Cabinet Grotesk',sans-serif;font-weight:700;font-size:8px">+18%</text>
+              <rect x="242" y="226" width="13" height="28" rx="3" fill="#DDD6FE"></rect>
+              <rect x="261" y="216" width="13" height="38" rx="3" fill="#DDD6FE"></rect>
+              <rect x="280" y="222" width="13" height="32" rx="3" fill="#DDD6FE"></rect>
+              <rect x="299" y="206" width="13" height="48" rx="3" fill="#A78BFA"></rect>
+              <rect x="318" y="196" width="13" height="58" rx="3" fill="#6D28D9"></rect>
+              <rect x="337" y="188" width="13" height="66" rx="3" fill="#6D28D9"></rect>
+            </svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:20px 12px 0">
+            <h3 style="margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.25;color:#0A0B0D">E-commerce</h3>
+            <span style="font-size:14px;font-weight:500;color:#5E6573">04</span>
+          </div>
+          <p style="margin:8px 12px 0;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#3C424D">Online stores designed to turn visitors into customers.</p>
+          <p style="margin:auto 12px 0;padding-top:14px;font-size:14px;line-height:1.6;font-weight:500;color:#5E6573">Shopify · WooCommerce · Store design · Product pages</p>
+        </article>
       </div>
     </div>
+  </section>
 
-    <hr class="footer-divider">
+  <!-- Selected Work -->
+  <section id="work" class="wrap" style="padding-top:clamp(96px,10vw,160px);padding-bottom:clamp(96px,10vw,160px)">
+    <div class="rv" style="display:flex;flex-direction:column;align-items:center;text-align:center">
+      <p class="eyebrow"><span class="eyebrow-dot"></span>Featured work</p>
+      <h2 style="margin:20px 0 0;font-family:'Clash Display',sans-serif;font-weight:500;color:var(--k5);font-size:clamp(36px,4.4vw,64px);line-height:1.04;letter-spacing:-0.02em">Selected <span style="color:var(--k20)">work</span></h2>
+      <p style="margin:18px auto 0;max-width:560px;font-size:18px;line-height:1.55;color:var(--k21)">Real products, shipped and in the hands of real users.</p>
+    </div>
+    <div class="rv" style="margin-top:clamp(48px,5vw,72px)">
+      <a class="wcard" href="https://trim-hq.com" target="_blank" rel="noopener" aria-label="Trim — open the live site">
+        <img class="zi" src="Assets/Trim Cover Art.png" alt="Trim homepage" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top center">
+        <div class="wglass">
+          <p style="margin:0;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(24px,2.6vw,36px);color:#fff">Trim</p>
+          <p style="margin:14px 0 0;font-size:clamp(17px,1.5vw,20px);line-height:1.45;color:#fff;max-width:520px">The creator marketing platform connecting brands with creators.</p>
+          <p style="margin:10px 0 0;font-size:15px;font-weight:500;color:#cce5fa">UX Design  |  Web App  |  Marketplace</p>
+        </div>
+      </a>
+    </div>
+  </section>
 
-    <div class="footer-bottom">
-      <p class="copyright">&copy; 2026 DKreative Studio. All rights reserved.</p>
-      <div class="footer-email"><img src="Assets/fe_mail.svg" alt="email icon"/><strong>dkreativestudiohq@gmail.com</strong></div>
-      <a href="#hero" class="footer-button"><img src="Assets/Arrow up.svg" alt="arrow up icon" class="arrow up"></a>
+  <!-- How We Work -->
+  <section id="process" style="border-top:1px solid var(--band-edge);border-bottom:1px solid var(--band-edge);background:var(--k10);color:#fff;padding:clamp(96px,10vw,160px) 0">
+    <div class="wrap">
+      <div class="rv" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
+        <div>
+          <p class="eyebrow" style="color:#fff"><span class="eyebrow-dot"></span>Process</p>
+          <h2 style="margin:20px 0 0;font-family:'Clash Display',sans-serif;font-weight:500;font-size:clamp(36px,4.4vw,64px);line-height:1.04;letter-spacing:-0.02em;color:#fff">How we <span style="color:#99ccf6">work</span></h2>
+        </div>
+        <p style="margin:0;max-width:400px;font-size:18px;line-height:1.55;color:var(--k25)">Five steps, the same on every project.</p>
+      </div>
+      <div class="tgrid" id="timeline">
+        <!-- Steps injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap" style="padding-top:clamp(96px,10vw,160px);padding-bottom:clamp(96px,10vw,160px)">
+    <div class="rv" style="display:flex;flex-wrap:wrap;gap:24px 48px;padding-top:28px">
+      <div style="flex:1 1 280px">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>FAQ</p>
+        <h2 style="margin:20px 0 0;font-family:'Clash Display',sans-serif;font-weight:500;color:var(--k5);font-size:clamp(36px,4.4vw,64px);line-height:1.04;letter-spacing:-0.02em">Common <span style="color:var(--k20)">questions</span></h2>
+      </div>
+      <div id="faq-list" style="flex:2 1 600px;min-width:0">
+        <!-- FAQ items injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap" style="padding-bottom:clamp(80px,9vw,140px)">
+    <div class="rv cta" style="position:relative;overflow:hidden;border-radius:32px;background:var(--cta-bg);box-shadow:var(--cta-ring);padding:clamp(64px,8vw,120px) clamp(24px,5vw,80px);text-align:center;color:#fff">
+      <svg viewBox="0 0 342 120" aria-hidden="true" class="corner c-tr"><path d="M0 0H56L176 120H120Z" fill="#b3d9f8"></path><path d="M56 0H112L232 120H176Z" fill="#cce5fa"></path><path d="M112 0H342V120H232Z" fill="#e6f2fd"></path></svg>
+      <svg viewBox="0 0 342 120" aria-hidden="true" class="corner c-bl"><path d="M0 0H56L176 120H120Z" fill="#b3d9f8"></path><path d="M56 0H112L232 120H176Z" fill="#cce5fa"></path><path d="M112 0H342V120H232Z" fill="#e6f2fd"></path></svg>
+      <div style="position:relative;display:flex;flex-direction:column;align-items:center">
+        <h2 style="margin:0;max-width:14ch;font-family:'Clash Display',sans-serif;font-weight:600;font-size:clamp(40px,5.4vw,80px);line-height:1;letter-spacing:-0.025em;color:#fff">Ready to make something real?</h2>
+        <p style="margin:24px 0 0;max-width:520px;font-size:20px;line-height:1.5;color:#e6f2fd">Tell us about your project through our short form, and we'll take it from there.</p>
+        <a class="btn btn--white" data-tf-popup="FbzTUHmy" data-tf-opacity="100" data-tf-size="90" style="margin-top:40px;cursor:pointer">Start a project
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3 11L11 3M11 3H4.5M11 3V9.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="padding-top:clamp(64px,7vw,96px)">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px">
+      <div style="flex:1 1 320px">
+        <span class="wm" role="img" aria-label="DKreative Studio" style="width:180px"></span>
+        <p style="margin:8px 0 0;font-size:12px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--k28)">Where vision becomes reality</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:48px 80px;font-size:16px">
+        <div>
+          <p style="margin:0 0 12px;font-size:14px;font-weight:500;color:var(--k21)">Sitemap</p>
+          <a class="nl" href="#about" style="display:flex">About</a>
+          <a class="nl" href="#services" style="display:flex">Services</a>
+          <a class="nl" href="#work" style="display:flex">Work</a>
+          <a class="nl" href="#process" style="display:flex">Process</a>
+        </div>
+        <div>
+          <p style="margin:0 0 12px;font-size:14px;font-weight:500;color:var(--k21)">Work with us</p>
+          <a class="nl" data-tf-popup="FbzTUHmy" data-tf-opacity="100" data-tf-size="90" style="display:flex;cursor:pointer">Start a project</a>
+        </div>
+        <div>
+          <p style="margin:0 0 12px;font-size:14px;font-weight:500;color:var(--k21)">Follow</p>
+          <a class="nl" href="https://instagram.com/dkreativestudio" target="_blank" rel="noopener" style="display:flex">Instagram</a>
+          <a class="nl" href="https://x.com/dkreativestudio" target="_blank" rel="noopener" style="display:flex">X</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:64px;padding-top:20px;padding-bottom:20px;border-top:1px solid var(--k22);font-size:14px;color:var(--k21)">
+      <span>&copy; 2026 DKreative Studio Ltd.</span>
+      <span id="lagos-time"></span>
+    </div>
+    <div class="mqw" aria-hidden="true" style="overflow:hidden;padding:clamp(16px,2vw,32px) 0 clamp(24px,3vw,48px)">
+      <div class="mq" id="marquee"></div>
     </div>
   </footer>
-<script src="https://embed.typeform.com/embed.js" defer></script>
-<script src="script.js" defer></script>
+
+  <button type="button" class="tog" id="theme-toggle" aria-label="Switch between light and dark theme" style="position:fixed;bottom:24px;right:24px;z-index:50">
+    <svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+    <svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"></path></svg>
+  </button>
+
+  <script src="script.js"></script>
 </body>
 </html>
